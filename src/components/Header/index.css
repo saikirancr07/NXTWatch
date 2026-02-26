@@ -1,0 +1,11 @@
+.back{
+    display: flex;
+    background-image: url('https://assets.ccbp.in/frontend/react-js/books-blog-bg.png');
+    height: 200px;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+}
+.mar{
+    margin-right: 20px;
+}

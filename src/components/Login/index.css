@@ -1,0 +1,19 @@
+
+.bg-container{
+    height: 100vh;
+    width: 100vw;
+    /* flex: display;
+    justify-content: center;
+    align-items: center;
+    background-color: blue; */
+}
+
+.form-container{
+    height: 500px;
+    width: 500px;
+    background-color: lightblue;
+    margin: auto;
+}
+.input{
+    width: 90%;
+}

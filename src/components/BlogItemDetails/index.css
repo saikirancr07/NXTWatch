@@ -1,0 +1,8 @@
+.bg-container{
+    display: flex;
+    justify-content: center;
+    width: 100vw;
+}
+.top-container{
+    width: 50vw;
+}
